@@ -1,0 +1,11 @@
+@UserManagementAPI_HostAddress = http://localhost:5008
+
+GET {{UserManagementAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{UserManagementAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
